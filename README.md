@@ -1,6 +1,3 @@
-Here is the updated `README.md` for your **sensor-only** repository, reflecting the simplified three-variable p5.js example (growing circle, rotating/scaling square, and wave line) along with the `.ino` parser, JSON preset import/export, and simulation mode.
-
-````markdown
 # Universal Web Serial + p5.js Bridge (Sensor Only)
 
 A zero-dependency browser bridge that connects **Arduino Uno R3**, **Arduino Uno R4**, and **ESP32** microcontrollers directly to **p5.js** creative coding sketches using the **Web Serial API**—no local Node.js server, serial proxy app, or extra libraries required.
@@ -25,7 +22,6 @@ A zero-dependency browser bridge that connects **Arduino Uno R3**, **Arduino Uno
 ├── sketch.js         # Simplified 3-variable p5.js demo (circle, square, wave)
 └── README.md         # Setup and deployment guide
 ```
-````
 
 ---
 
